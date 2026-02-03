@@ -12,10 +12,10 @@
     }
   },
   "bom": {
-    "replace": [
+    "remove": [
       {
-        "purl": "pkg:github/scanoss/scanoss.py",
-        "replace_with": "pkg:github/scanoss/scanoss-winnowing.py"
+        "path": "Dockerfile",
+        "purl": "pkg:github/scanoss/scanoss-winnowing.py"
       }
     ]
   }
