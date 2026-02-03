@@ -10,20 +10,6 @@
       },
       "sizes": {}
     }
-  },
-  "bom": {
-    "include": [
-      {
-        "purl": "pkg:github/scanoss/scanoss.py"
-      },
-      {
-        "purl": "pkg:pypi/scanoss"
-      },
-      {
-        "purl": "pkg:github/scanoss/scanoss-winnowing.py"
-      }
-    ],
-    "remove": []
   }
 }
 

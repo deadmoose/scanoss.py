@@ -126,7 +126,7 @@
         "version": "5.4.20"
       },
       "source_hash": "81691e4e2aa452c26ccf935c87c5ce71",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -255,7 +255,7 @@
         "version": "5.4.20"
       },
       "source_hash": "eab740593edca8230a802a0cbec32e59",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "7863e4f56ccb26d13eb5fc1df62cec94",
       "vendor": "scanoss",
@@ -384,7 +384,7 @@
         "version": "5.4.20"
       },
       "source_hash": "f1ccea32cf09cf837f9d15949056c5e3",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -528,7 +528,7 @@
         "version": "5.4.20"
       },
       "source_hash": "5f5dfe1fd8bf541ea953688d2cb5a133",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "25a32e9479313b5bd79d9955bdeacd7d",
       "vendor": "scanoss",
@@ -657,7 +657,7 @@
         "version": "5.4.20"
       },
       "source_hash": "d7846b2e2bb98fe6b97ef232f1b9b66c",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -786,7 +786,7 @@
         "version": "5.4.20"
       },
       "source_hash": "d7846b2e2bb98fe6b97ef232f1b9b66c",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -915,7 +915,7 @@
         "version": "5.4.20"
       },
       "source_hash": "d7846b2e2bb98fe6b97ef232f1b9b66c",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -1049,7 +1049,7 @@
         "version": "5.4.20"
       },
       "source_hash": "5fb425d80723abf3986f4017bfba5aeb",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -1178,7 +1178,7 @@
         "version": "5.4.20"
       },
       "source_hash": "d7846b2e2bb98fe6b97ef232f1b9b66c",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -1307,7 +1307,7 @@
         "version": "5.4.20"
       },
       "source_hash": "d7846b2e2bb98fe6b97ef232f1b9b66c",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -1441,7 +1441,7 @@
         "version": "5.4.20"
       },
       "source_hash": "10bf47030a2283fdb4e985d822debbe3",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -1575,7 +1575,7 @@
         "version": "5.4.20"
       },
       "source_hash": "4fa1740c74b5cfa85033ff813e077ae0",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -1709,7 +1709,7 @@
         "version": "5.4.20"
       },
       "source_hash": "b331530f3152a90e7f15d14d8b6e0d36",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -1843,7 +1843,7 @@
         "version": "5.4.20"
       },
       "source_hash": "ec79c3f3480e308c691470d40ce30aac",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -1972,7 +1972,7 @@
         "version": "5.4.20"
       },
       "source_hash": "d7846b2e2bb98fe6b97ef232f1b9b66c",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -2101,7 +2101,7 @@
         "version": "5.4.20"
       },
       "source_hash": "d7846b2e2bb98fe6b97ef232f1b9b66c",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -2235,7 +2235,7 @@
         "version": "5.4.20"
       },
       "source_hash": "9483e4fd134e858c0f6a4180d4634bb5",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -2369,7 +2369,7 @@
         "version": "5.4.20"
       },
       "source_hash": "1a83f3913ade8af2bc92c6208e41fbef",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -2498,7 +2498,7 @@
         "version": "5.4.20"
       },
       "source_hash": "11d0f68db66ebe04f2e74a761e1ad067",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "00e7b8aa29c812271c0fb848959dc119",
       "vendor": "scanoss",
@@ -2627,7 +2627,7 @@
         "version": "5.4.20"
       },
       "source_hash": "11d0f68db66ebe04f2e74a761e1ad067",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "00e7b8aa29c812271c0fb848959dc119",
       "vendor": "scanoss",
@@ -2761,7 +2761,7 @@
         "version": "5.4.20"
       },
       "source_hash": "15d9e25878645776b647c7780901b914",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -2895,7 +2895,7 @@
         "version": "5.4.20"
       },
       "source_hash": "0e7c62b931fc8e8cc29e28692dcf045f",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -3024,7 +3024,7 @@
         "version": "5.4.20"
       },
       "source_hash": "f2aec0bb6c73857363801121a00ed74f",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "533479445eef9897af24ea019ce081b6",
       "vendor": "scanoss",
@@ -3153,7 +3153,7 @@
         "version": "5.4.20"
       },
       "source_hash": "f2aec0bb6c73857363801121a00ed74f",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "533479445eef9897af24ea019ce081b6",
       "vendor": "scanoss",
@@ -3287,7 +3287,7 @@
         "version": "5.4.20"
       },
       "source_hash": "e8c2c051f3881ad65fb1f7852ffffa34",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -3416,7 +3416,7 @@
         "version": "5.4.20"
       },
       "source_hash": "ec1481369ad6bc6416d1fe14dcb8d336",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "704d132172b3f9852eb9485a8db6f56b",
       "vendor": "scanoss",
@@ -3545,7 +3545,7 @@
         "version": "5.4.20"
       },
       "source_hash": "d7846b2e2bb98fe6b97ef232f1b9b66c",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -3674,7 +3674,7 @@
         "version": "5.4.20"
       },
       "source_hash": "d7846b2e2bb98fe6b97ef232f1b9b66c",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -3808,7 +3808,7 @@
         "version": "5.4.20"
       },
       "source_hash": "69bcf8cce4ab10bcbbb535c4c99824fe",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -3937,7 +3937,7 @@
         "version": "5.4.20"
       },
       "source_hash": "cc3c470f1757672bc0b8536280a0535b",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "704d132172b3f9852eb9485a8db6f56b",
       "vendor": "scanoss",
@@ -4066,7 +4066,7 @@
         "version": "5.4.20"
       },
       "source_hash": "fcedfcce9faad20b601d3c8cdf0c551d",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -4195,7 +4195,7 @@
         "version": "5.4.20"
       },
       "source_hash": "fcedfcce9faad20b601d3c8cdf0c551d",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -4329,7 +4329,7 @@
         "version": "5.4.20"
       },
       "source_hash": "9027adde03f06854b004a116a4bb3e2c",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -4463,7 +4463,7 @@
         "version": "5.4.20"
       },
       "source_hash": "9ba439813366f20d0ad49f8735e2a801",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -4592,7 +4592,7 @@
         "version": "5.4.20"
       },
       "source_hash": "aff1317de28f849badf0f513aa7c4b04",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -4721,7 +4721,7 @@
         "version": "5.4.20"
       },
       "source_hash": "aff1317de28f849badf0f513aa7c4b04",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -4855,7 +4855,7 @@
         "version": "5.4.20"
       },
       "source_hash": "7b272bf03e0ac7f13ffe0d71c59a8a2e",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -4984,7 +4984,7 @@
         "version": "5.4.20"
       },
       "source_hash": "807e9aac406839364d6d1f7cd93d51e9",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "704d132172b3f9852eb9485a8db6f56b",
       "vendor": "scanoss",
@@ -5128,7 +5128,7 @@
         "version": "5.4.20"
       },
       "source_hash": "972c6262e5f4a33c4ac588b6ca9c0cb6",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "25a32e9479313b5bd79d9955bdeacd7d",
       "vendor": "scanoss",
@@ -5262,7 +5262,7 @@
         "version": "5.4.20"
       },
       "source_hash": "807d3a5b1142372b9e33da663d1daf49",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -5401,7 +5401,7 @@
         "version": "5.4.20"
       },
       "source_hash": "7d5b0bd171a14b23b58c210e57fe1535",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "88cc3424aa7867d8c7d52d4007ffcbc2",
       "vendor": "scanoss",
@@ -5535,7 +5535,7 @@
         "version": "5.4.20"
       },
       "source_hash": "200bd597245371e625b5280d9a8461aa",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "05e2d58a759dc8861127e8de2ad178ae",
       "vendor": "scanoss",
@@ -5664,7 +5664,7 @@
         "version": "5.4.20"
       },
       "source_hash": "c4a71c3b74e5e2901b9b037281bcc4b9",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "91d54a34c46150396ea53d45c34ef818",
       "vendor": "scanoss",
@@ -5793,7 +5793,7 @@
         "version": "5.4.20"
       },
       "source_hash": "5164759a0b84da5b7212bc98ee743f47",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "df097eccb57a0dccae0081bff1c0da50",
       "vendor": "scanoss",
@@ -5927,7 +5927,7 @@
         "version": "5.4.20"
       },
       "source_hash": "2c447eb21eda70573d24c4467fc393c3",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "2eaf825b15019e53e624dd44bcfce8b6",
       "vendor": "scanoss",
@@ -6056,7 +6056,7 @@
         "version": "5.4.20"
       },
       "source_hash": "f2aec0bb6c73857363801121a00ed74f",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "533479445eef9897af24ea019ce081b6",
       "vendor": "scanoss",
@@ -6185,7 +6185,7 @@
         "version": "5.4.20"
       },
       "source_hash": "df71f3e288c683ad5d17e4bd5d055cb0",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "91d54a34c46150396ea53d45c34ef818",
       "vendor": "scanoss",
@@ -6319,7 +6319,7 @@
         "version": "5.4.20"
       },
       "source_hash": "b01e2fd64924276dd34a5656de7388e2",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "def1b574a8702cd8b46a985704ec1100",
       "vendor": "scanoss",
@@ -6458,7 +6458,7 @@
         "version": "5.4.20"
       },
       "source_hash": "75868365faa523c5ec790a2b692c8bb5",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "88cc3424aa7867d8c7d52d4007ffcbc2",
       "vendor": "scanoss",
@@ -6592,7 +6592,7 @@
         "version": "5.4.20"
       },
       "source_hash": "ac19e4b98f3999c9b295315ff0bf45f5",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "491abca9668edb30845579148d8c4b14",
       "vendor": "scanoss",
@@ -6736,7 +6736,7 @@
         "version": "5.4.20"
       },
       "source_hash": "ea1f08024daf1e9d3662fca3f5f28c42",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "7ef20b29cb80ac5230dfa2442f8c7777",
       "vendor": "scanoss",
@@ -6865,7 +6865,7 @@
         "version": "5.4.20"
       },
       "source_hash": "f2aec0bb6c73857363801121a00ed74f",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "533479445eef9897af24ea019ce081b6",
       "vendor": "scanoss",
@@ -6999,7 +6999,7 @@
         "version": "5.4.20"
       },
       "source_hash": "bc3c56dd36b13c0b0b65fb0a75dbb34d",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "491abca9668edb30845579148d8c4b14",
       "vendor": "scanoss",
@@ -7133,7 +7133,7 @@
         "version": "5.4.20"
       },
       "source_hash": "1de93c32f3bffacc0545f83dadcbaff3",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "491abca9668edb30845579148d8c4b14",
       "vendor": "scanoss",
@@ -7272,7 +7272,7 @@
         "version": "5.4.20"
       },
       "source_hash": "52d3fd82510d9e2e1286e84a9c2b92ad",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "88cc3424aa7867d8c7d52d4007ffcbc2",
       "vendor": "scanoss",
@@ -7406,7 +7406,7 @@
         "version": "5.4.20"
       },
       "source_hash": "b4dbbc611cfb72e341088af33214d30b",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "491abca9668edb30845579148d8c4b14",
       "vendor": "scanoss",
@@ -7540,7 +7540,7 @@
         "version": "5.4.20"
       },
       "source_hash": "35fd47d86ac7f41b79eb7e8ea2ec1a78",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "491abca9668edb30845579148d8c4b14",
       "vendor": "scanoss",
@@ -7679,7 +7679,7 @@
         "version": "5.4.20"
       },
       "source_hash": "233399c6dd70d0272edd45deac83c33a",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "491abca9668edb30845579148d8c4b14",
       "vendor": "scanoss",
@@ -7813,7 +7813,7 @@
         "version": "5.4.20"
       },
       "source_hash": "e9c5e895d58c0925b1ab45a73489ff5d",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "491abca9668edb30845579148d8c4b14",
       "vendor": "scanoss",
@@ -7942,7 +7942,7 @@
         "version": "5.4.20"
       },
       "source_hash": "0c7f3217da83272dc8a611c6d8fefb91",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "12a3281e7180fd0e6b9ee9aac440a684",
       "vendor": "scanoss",
@@ -8081,7 +8081,7 @@
         "version": "5.4.20"
       },
       "source_hash": "5510b6cf74fd6fdcad034dba152e95ec",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "88cc3424aa7867d8c7d52d4007ffcbc2",
       "vendor": "scanoss",
@@ -8210,7 +8210,7 @@
         "version": "5.4.20"
       },
       "source_hash": "16818854649460315df4b50203663370",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "12a3281e7180fd0e6b9ee9aac440a684",
       "vendor": "scanoss",
@@ -8349,7 +8349,7 @@
         "version": "5.4.20"
       },
       "source_hash": "d7abd5fb87294b09a71d5c7ffed2ad42",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "88cc3424aa7867d8c7d52d4007ffcbc2",
       "vendor": "scanoss",
@@ -8488,7 +8488,7 @@
         "version": "5.4.20"
       },
       "source_hash": "898f0636893b93f16bca51f403623d0a",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "88cc3424aa7867d8c7d52d4007ffcbc2",
       "vendor": "scanoss",
@@ -8617,7 +8617,7 @@
         "version": "5.4.20"
       },
       "source_hash": "bb852be2445adb9ee5b281ff50018217",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "533479445eef9897af24ea019ce081b6",
       "vendor": "scanoss",
@@ -8761,7 +8761,7 @@
         "version": "5.4.20"
       },
       "source_hash": "dc9ecd10adc7194e1994dacb2d1ad6a7",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "25a32e9479313b5bd79d9955bdeacd7d",
       "vendor": "scanoss",
@@ -8890,7 +8890,7 @@
         "version": "5.4.20"
       },
       "source_hash": "fa9a300a873a44d924384a8542bdfd6d",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -9034,7 +9034,7 @@
         "version": "5.4.20"
       },
       "source_hash": "f0cfbe5fcc3b282fec08461d5dd65f1b",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "25a32e9479313b5bd79d9955bdeacd7d",
       "vendor": "scanoss",
@@ -9163,7 +9163,7 @@
         "version": "5.4.20"
       },
       "source_hash": "f2aec0bb6c73857363801121a00ed74f",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "533479445eef9897af24ea019ce081b6",
       "vendor": "scanoss",
@@ -9292,7 +9292,7 @@
         "version": "5.4.20"
       },
       "source_hash": "b9face720e8421be43b3100103302bf9",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "ab2e7d5900d4f185dcfc346b4b6c8bef",
       "vendor": "scanoss",
@@ -9431,7 +9431,7 @@
         "version": "5.4.20"
       },
       "source_hash": "c55b2156f101f0c2c119aa2a11d673b8",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "88cc3424aa7867d8c7d52d4007ffcbc2",
       "vendor": "scanoss",
@@ -9560,7 +9560,7 @@
         "version": "5.4.20"
       },
       "source_hash": "f5246ff953c730bca3acb977b4778ece",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "533479445eef9897af24ea019ce081b6",
       "vendor": "scanoss",
@@ -9704,7 +9704,7 @@
         "version": "5.4.20"
       },
       "source_hash": "271ce1f10b6fee1f380ce01c1162ea54",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "fe59e44f35670d5dee159ced023c3199",
       "vendor": "scanoss",
@@ -9848,7 +9848,7 @@
         "version": "5.4.20"
       },
       "source_hash": "0ae54e3aa55f1a5279ad9e5de69cf0ed",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "25a32e9479313b5bd79d9955bdeacd7d",
       "vendor": "scanoss",
@@ -9992,7 +9992,7 @@
         "version": "5.4.20"
       },
       "source_hash": "4443723d4649ff3a33792c0a417a3428",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "25a32e9479313b5bd79d9955bdeacd7d",
       "vendor": "scanoss",
@@ -10136,7 +10136,7 @@
         "version": "5.4.20"
       },
       "source_hash": "8109a183e06165144dc8d97b791c130f",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "7ef20b29cb80ac5230dfa2442f8c7777",
       "vendor": "scanoss",
@@ -10265,7 +10265,7 @@
         "version": "5.4.20"
       },
       "source_hash": "cdec18a1e359b080e250d9caad483e0e",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "1c933e37b0d719e01d47a8c6f66c9943",
       "vendor": "scanoss",
@@ -10409,7 +10409,7 @@
         "version": "5.4.20"
       },
       "source_hash": "8e414b04488fe64f0246d181b0f79887",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "25a32e9479313b5bd79d9955bdeacd7d",
       "vendor": "scanoss",
@@ -10538,7 +10538,7 @@
         "version": "5.4.20"
       },
       "source_hash": "d4af5305d9a9dc2ffa28b6618c847a6b",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -10667,7 +10667,7 @@
         "version": "5.4.20"
       },
       "source_hash": "ad7380f358484063df94492e9676a8b6",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "704d132172b3f9852eb9485a8db6f56b",
       "vendor": "scanoss",
@@ -10801,7 +10801,7 @@
         "version": "5.4.20"
       },
       "source_hash": "2f1abcfaf1137a8eb73bc628654ee89b",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "df097eccb57a0dccae0081bff1c0da50",
       "vendor": "scanoss",
@@ -10930,7 +10930,7 @@
         "version": "5.4.20"
       },
       "source_hash": "399a5581625d10c197d65e46b2408a93",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "704d132172b3f9852eb9485a8db6f56b",
       "vendor": "scanoss",
@@ -11069,7 +11069,7 @@
         "version": "5.4.20"
       },
       "source_hash": "8bc1524b30e12f42667e3a0895d085b2",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "88cc3424aa7867d8c7d52d4007ffcbc2",
       "vendor": "scanoss",
@@ -11198,7 +11198,7 @@
         "version": "5.4.20"
       },
       "source_hash": "3a95541e42aa6655eacb1bdf267879c0",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -11327,7 +11327,7 @@
         "version": "5.4.20"
       },
       "source_hash": "6ade919c47019c6ab30c9b343dd1e843",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "533479445eef9897af24ea019ce081b6",
       "vendor": "scanoss",
@@ -11456,7 +11456,7 @@
         "version": "5.4.20"
       },
       "source_hash": "9c387b96e0b768a62605416b8e9836e1",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "533479445eef9897af24ea019ce081b6",
       "vendor": "scanoss",
@@ -11585,7 +11585,7 @@
         "version": "5.4.20"
       },
       "source_hash": "f31bcb3b68124b7652f589658a57ee97",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "beaf52a6e29d285d9a35b4b040db756e",
       "vendor": "scanoss",
@@ -11714,7 +11714,7 @@
         "version": "5.4.20"
       },
       "source_hash": "53494addbc63762b5fa53378506ebc82",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "12a3281e7180fd0e6b9ee9aac440a684",
       "vendor": "scanoss",
@@ -11843,7 +11843,7 @@
         "version": "5.4.20"
       },
       "source_hash": "5bbdb249273843f17e0255cf313cf58a",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "533479445eef9897af24ea019ce081b6",
       "vendor": "scanoss",
@@ -11987,7 +11987,7 @@
         "version": "5.4.20"
       },
       "source_hash": "c12f4eaff15677ae575e4e42d7d342ce",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "7ef20b29cb80ac5230dfa2442f8c7777",
       "vendor": "scanoss",
@@ -12107,7 +12107,7 @@
         "pkg:pypi/scanoss"
       ],
       "rank": 999,
-      "release_date": "2025-04-23",
+      "release_date": "2025-03-19",
       "server": {
         "kb_version": {
           "daily": "26.02.03",
@@ -12116,11 +12116,11 @@
         "version": "5.4.20"
       },
       "source_hash": "4da8fd0b21ccb72ff91333c1f72d8c8a",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
-      "url_hash": "533479445eef9897af24ea019ce081b6",
+      "url_hash": "bb9695d2377a54f8167bce4ee2178c77",
       "vendor": "scanoss",
-      "version": "v1.22.0"
+      "version": "v1.20.6"
     }
   ],
   "tests/grpc-client-test.py": [
@@ -12236,7 +12236,7 @@
         "pkg:pypi/scanoss"
       ],
       "rank": 999,
-      "release_date": "2025-04-23",
+      "release_date": "2025-03-19",
       "server": {
         "kb_version": {
           "daily": "26.02.03",
@@ -12245,11 +12245,11 @@
         "version": "5.4.20"
       },
       "source_hash": "6affe41be6fd60e33345780eaec6be7e",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
-      "url_hash": "533479445eef9897af24ea019ce081b6",
+      "url_hash": "bb9695d2377a54f8167bce4ee2178c77",
       "vendor": "scanoss",
-      "version": "v1.22.0"
+      "version": "v1.20.6"
     }
   ],
   "tests/scancodedeps-test.py": [
@@ -12374,7 +12374,7 @@
         "version": "5.4.20"
       },
       "source_hash": "1032076d7d27dd5fe3a9a91614703376",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "697f41b09ee18b26c2d51f030a56bdd9",
       "vendor": "scanoss",
@@ -12518,7 +12518,7 @@
         "version": "5.4.20"
       },
       "source_hash": "0d5f397e7d455f2fe231755a15d37778",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "25a32e9479313b5bd79d9955bdeacd7d",
       "vendor": "scanoss",
@@ -12647,7 +12647,7 @@
         "version": "5.4.20"
       },
       "source_hash": "ad84baab1fe6cc41f2892c96b6d72058",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "b2393646c371778f00121b9f3a74a6a5",
       "vendor": "scanoss",
@@ -12776,7 +12776,7 @@
         "version": "5.4.20"
       },
       "source_hash": "8dc38c280b621ce5b8f32598924a8adb",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "533479445eef9897af24ea019ce081b6",
       "vendor": "scanoss",
@@ -12920,7 +12920,7 @@
         "version": "5.4.20"
       },
       "source_hash": "654506cbc8489a22dde9473423a8c681",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "7ef20b29cb80ac5230dfa2442f8c7777",
       "vendor": "scanoss",
@@ -13059,7 +13059,7 @@
         "version": "5.4.20"
       },
       "source_hash": "8d03e33e407bf522ad458ea526dd21c1",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "88cc3424aa7867d8c7d52d4007ffcbc2",
       "vendor": "scanoss",
@@ -13198,7 +13198,7 @@
         "version": "5.4.20"
       },
       "source_hash": "f52611ff85891a24da0fde886b6bc50b",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "88cc3424aa7867d8c7d52d4007ffcbc2",
       "vendor": "scanoss",
@@ -13327,7 +13327,7 @@
         "version": "5.4.20"
       },
       "source_hash": "2261b86f23fb2a2715a6a4ff1c80cd9f",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "697f41b09ee18b26c2d51f030a56bdd9",
       "vendor": "scanoss",
@@ -13471,7 +13471,7 @@
         "version": "5.4.20"
       },
       "source_hash": "acc29fb1118bf75528d61f08a91d1f9d",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "25a32e9479313b5bd79d9955bdeacd7d",
       "vendor": "scanoss",
@@ -13600,7 +13600,7 @@
         "version": "5.4.20"
       },
       "source_hash": "016adc9ad59a943f36bcd78ce7f8d84b",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "1c41d3086bd9d9be0c62b73d9d9f64be",
       "vendor": "scanoss",
@@ -13744,7 +13744,7 @@
         "version": "5.4.20"
       },
       "source_hash": "e9c8bf582a13721ca6fc5818bcd89990",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "7ef20b29cb80ac5230dfa2442f8c7777",
       "vendor": "scanoss",
@@ -13873,7 +13873,7 @@
         "version": "5.4.20"
       },
       "source_hash": "400d642e1837da0ce5203b0962c8a84d",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "2e7e48fdc0e929dafd8f367b75064f59",
       "vendor": "scanoss",
@@ -13916,7 +13916,7 @@
         "version": "5.4.20"
       },
       "source_hash": "0294ff6ec532774bdcbd485d06d19b8f",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss-winnowing.py",
       "url_hash": "c51a6087181101f6cb191ac001cdae0d",
       "vendor": "scanoss",
@@ -14045,7 +14045,7 @@
         "version": "5.4.20"
       },
       "source_hash": "00afbf08b3fb26a549eebd7b172a84a1",
-      "status": "identified",
+      "status": "pending",
       "url": "https://github.com/scanoss/scanoss.py",
       "url_hash": "533479445eef9897af24ea019ce081b6",
       "vendor": "scanoss",
